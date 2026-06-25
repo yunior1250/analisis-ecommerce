@@ -1,0 +1,23 @@
+# Entorno virtual (cada quien crea el suyo)
+venv/
+
+# Datasets pesados (se descargan de Kaggle, no se versionan)
+*.csv
+*.zip
+
+# Credenciales (NUNCA subir)
+.kaggle/
+*.json
+
+# Jupyter
+.ipynb_checkpoints/
+Untitled.ipynb
+
+# Sistema
+__pycache__/
+*.pyc
+.DS_Store
+
+# Notas privadas de sesión (NO subir)
+RESUMEN_SESION.md
+PROGRESO.md
